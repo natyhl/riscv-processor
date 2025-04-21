@@ -88,7 +88,7 @@
         </entry>
         <entry>
           <string>Output Splitting</string>
-          <string>0-7,0-32,0-63</string>
+          <string>0-7,0-31,0-63</string>
         </entry>
       </elementAttributes>
       <pos x="-560" y="-320"/>
@@ -1656,7 +1656,7 @@
       <elementAttributes>
         <entry>
           <string>Bits</string>
-          <int>32</int>
+          <int>64</int>
         </entry>
         <entry>
           <string>flipSelPos</string>
@@ -1824,12 +1824,12 @@
       <p2 x="-200" y="1040"/>
     </wire>
     <wire>
-      <p1 x="420" y="-20"/>
-      <p2 x="560" y="-20"/>
-    </wire>
-    <wire>
       <p1 x="-260" y="-20"/>
       <p2 x="-200" y="-20"/>
+    </wire>
+    <wire>
+      <p1 x="420" y="-20"/>
+      <p2 x="540" y="-20"/>
     </wire>
     <wire>
       <p1 x="-540" y="20"/>
@@ -2132,7 +2132,7 @@
       <p2 x="-500" y="-100"/>
     </wire>
     <wire>
-      <p1 x="560" y="-100"/>
+      <p1 x="540" y="-100"/>
       <p2 x="620" y="-100"/>
     </wire>
     <wire>
@@ -2216,10 +2216,6 @@
       <p2 x="400" y="-40"/>
     </wire>
     <wire>
-      <p1 x="560" y="-100"/>
-      <p2 x="560" y="-20"/>
-    </wire>
-    <wire>
       <p1 x="640" y="-280"/>
       <p2 x="640" y="-220"/>
     </wire>
@@ -2238,6 +2234,10 @@
     <wire>
       <p1 x="-620" y="-200"/>
       <p2 x="-620" y="0"/>
+    </wire>
+    <wire>
+      <p1 x="540" y="-100"/>
+      <p2 x="540" y="-20"/>
     </wire>
   </wires>
   <measurementOrdering/>

@@ -23,7 +23,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>5</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="180" y="180"/>
@@ -37,7 +37,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>5</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="180" y="280"/>
@@ -55,7 +55,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>5</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="180" y="380"/>
@@ -73,7 +73,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>5</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="180" y="480"/>
@@ -129,7 +129,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>5</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="-60" y="100"/>
@@ -143,7 +143,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>5</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="-60" y="160"/>
@@ -191,7 +191,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>5</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="180" y="580"/>
@@ -317,6 +317,10 @@
       <elementName>Const</elementName>
       <elementAttributes>
         <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
           <string>Value</string>
           <long>99</long>
         </entry>
@@ -327,10 +331,6 @@
         <entry>
           <string>intFormat</string>
           <intFormat>bin</intFormat>
-        </entry>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="3"/>
         </entry>
       </elementAttributes>
       <pos x="560" y="180"/>

@@ -31,7 +31,7 @@
         </entry>
         <entry>
           <string>Bits</string>
-          <int>8</int>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="160" y="180"/>
@@ -101,7 +101,7 @@
       <elementAttributes>
         <entry>
           <string>Input Splitting</string>
-          <string>8</string>
+          <string>64</string>
         </entry>
         <entry>
           <string>Output Splitting</string>
