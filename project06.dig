@@ -1844,6 +1844,10 @@
       <elementName>Demultiplexer</elementName>
       <elementAttributes>
         <entry>
+          <string>Bits</string>
+          <int>64</int>
+        </entry>
+        <entry>
           <string>flipSelPos</string>
           <boolean>true</boolean>
         </entry>
@@ -1992,7 +1996,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>LD</string>
+          <string>ld</string>
         </entry>
       </elementAttributes>
       <pos x="40" y="-40"/>
@@ -2006,7 +2010,7 @@
         </entry>
         <entry>
           <string>NetName</string>
-          <string>STR</string>
+          <string>str</string>
         </entry>
       </elementAttributes>
       <pos x="0" y="-40"/>
@@ -2082,6 +2086,10 @@
           <string>Value</string>
           <long>0</long>
         </entry>
+        <entry>
+          <string>Bits</string>
+          <int>64</int>
+        </entry>
       </elementAttributes>
       <pos x="-180" y="-660"/>
     </visualElement>
@@ -2091,6 +2099,10 @@
         <entry>
           <string>Value</string>
           <long>0</long>
+        </entry>
+        <entry>
+          <string>Bits</string>
+          <int>64</int>
         </entry>
       </elementAttributes>
       <pos x="-180" y="-640"/>
