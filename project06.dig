@@ -2076,48 +2076,6 @@
       <pos x="-740" y="40"/>
     </visualElement>
     <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>imm-U</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-200" y="-700"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>imm-B</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-200" y="-720"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Tunnel</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>NetName</string>
-          <string>imm-S</string>
-        </entry>
-      </elementAttributes>
-      <pos x="-200" y="-740"/>
-    </visualElement>
-    <visualElement>
       <elementName>Const</elementName>
       <elementAttributes>
         <entry>
@@ -2136,6 +2094,48 @@
         </entry>
       </elementAttributes>
       <pos x="-180" y="-640"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>imm-U</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-180" y="-680"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>imm-B</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-180" y="-700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>imm-S</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-180" y="-720"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -2448,7 +2448,7 @@
       <p2 x="-540" y="-680"/>
     </wire>
     <wire>
-      <p1 x="-220" y="-680"/>
+      <p1 x="-180" y="-680"/>
       <p2 x="-160" y="-680"/>
     </wire>
     <wire>
@@ -2572,7 +2572,7 @@
       <p2 x="-80" y="-700"/>
     </wire>
     <wire>
-      <p1 x="-200" y="-700"/>
+      <p1 x="-180" y="-700"/>
       <p2 x="-160" y="-700"/>
     </wire>
     <wire>
@@ -2684,7 +2684,7 @@
       <p2 x="-540" y="-720"/>
     </wire>
     <wire>
-      <p1 x="-200" y="-720"/>
+      <p1 x="-180" y="-720"/>
       <p2 x="-160" y="-720"/>
     </wire>
     <wire>
@@ -2772,7 +2772,7 @@
       <p2 x="-540" y="-740"/>
     </wire>
     <wire>
-      <p1 x="-200" y="-740"/>
+      <p1 x="-220" y="-740"/>
       <p2 x="-160" y="-740"/>
     </wire>
     <wire>
@@ -3032,7 +3032,7 @@
       <p2 x="-1820" y="240"/>
     </wire>
     <wire>
-      <p1 x="-220" y="-680"/>
+      <p1 x="-220" y="-740"/>
       <p2 x="-220" y="60"/>
     </wire>
     <wire>
