@@ -224,6 +224,10 @@
       <elementName>And</elementName>
       <elementAttributes>
         <entry>
+          <string>Bits</string>
+          <int>64</int>
+        </entry>
+        <entry>
           <string>wideShape</string>
           <boolean>true</boolean>
         </entry>
@@ -233,6 +237,10 @@
     <visualElement>
       <elementName>Or</elementName>
       <elementAttributes>
+        <entry>
+          <string>Bits</string>
+          <int>64</int>
+        </entry>
         <entry>
           <string>wideShape</string>
           <boolean>true</boolean>
@@ -263,7 +271,7 @@
         </entry>
         <entry>
           <string>Output Splitting</string>
-          <string>0-31</string>
+          <string>0-6</string>
         </entry>
       </elementAttributes>
       <pos x="80" y="700"/>
@@ -277,7 +285,7 @@
         </entry>
         <entry>
           <string>Output Splitting</string>
-          <string>0-31</string>
+          <string>0-6</string>
         </entry>
       </elementAttributes>
       <pos x="80" y="820"/>
