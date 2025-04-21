@@ -1529,7 +1529,7 @@
       <elementAttributes>
         <entry>
           <string>Selector Bits</string>
-          <int>2</int>
+          <int>3</int>
         </entry>
         <entry>
           <string>Bits</string>
@@ -1555,20 +1555,6 @@
         </entry>
       </elementAttributes>
       <pos x="-160" y="-820"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Const</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Value</string>
-          <long>0</long>
-        </entry>
-        <entry>
-          <string>Bits</string>
-          <int>64</int>
-        </entry>
-      </elementAttributes>
-      <pos x="-200" y="-720"/>
     </visualElement>
     <visualElement>
       <elementName>Tunnel</elementName>
@@ -2089,6 +2075,68 @@
       </elementAttributes>
       <pos x="-740" y="40"/>
     </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>imm-U</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-200" y="-700"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>imm-B</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-200" y="-720"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Tunnel</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="2"/>
+        </entry>
+        <entry>
+          <string>NetName</string>
+          <string>imm-S</string>
+        </entry>
+      </elementAttributes>
+      <pos x="-200" y="-740"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+      </elementAttributes>
+      <pos x="-180" y="-660"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Const</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Value</string>
+          <long>0</long>
+        </entry>
+      </elementAttributes>
+      <pos x="-180" y="-640"/>
+    </visualElement>
   </visualElements>
   <wires>
     <wire>
@@ -2218,6 +2266,10 @@
     <wire>
       <p1 x="820" y="-660"/>
       <p2 x="860" y="-660"/>
+    </wire>
+    <wire>
+      <p1 x="-180" y="-660"/>
+      <p2 x="-160" y="-660"/>
     </wire>
     <wire>
       <p1 x="-1080" y="-660"/>
@@ -2396,6 +2448,10 @@
       <p2 x="-540" y="-680"/>
     </wire>
     <wire>
+      <p1 x="-220" y="-680"/>
+      <p2 x="-160" y="-680"/>
+    </wire>
+    <wire>
       <p1 x="-820" y="40"/>
       <p2 x="-740" y="40"/>
     </wire>
@@ -2510,6 +2566,14 @@
     <wire>
       <p1 x="-560" y="-700"/>
       <p2 x="-540" y="-700"/>
+    </wire>
+    <wire>
+      <p1 x="-120" y="-700"/>
+      <p2 x="-80" y="-700"/>
+    </wire>
+    <wire>
+      <p1 x="-200" y="-700"/>
+      <p2 x="-160" y="-700"/>
     </wire>
     <wire>
       <p1 x="820" y="-60"/>
@@ -2708,12 +2772,8 @@
       <p2 x="-540" y="-740"/>
     </wire>
     <wire>
-      <p1 x="-220" y="-740"/>
+      <p1 x="-200" y="-740"/>
       <p2 x="-160" y="-740"/>
-    </wire>
-    <wire>
-      <p1 x="-120" y="-740"/>
-      <p2 x="-80" y="-740"/>
     </wire>
     <wire>
       <p1 x="-720" y="100"/>
@@ -2868,6 +2928,10 @@
       <p2 x="-1240" y="-640"/>
     </wire>
     <wire>
+      <p1 x="-180" y="-640"/>
+      <p2 x="-160" y="-640"/>
+    </wire>
+    <wire>
       <p1 x="0" y="-40"/>
       <p2 x="0" y="0"/>
     </wire>
@@ -2929,7 +2993,7 @@
     </wire>
     <wire>
       <p1 x="-80" y="-800"/>
-      <p2 x="-80" y="-740"/>
+      <p2 x="-80" y="-700"/>
     </wire>
     <wire>
       <p1 x="-720" y="60"/>
@@ -2968,7 +3032,7 @@
       <p2 x="-1820" y="240"/>
     </wire>
     <wire>
-      <p1 x="-220" y="-740"/>
+      <p1 x="-220" y="-680"/>
       <p2 x="-220" y="60"/>
     </wire>
     <wire>
