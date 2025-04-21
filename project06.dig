@@ -2212,22 +2212,66 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>00-add-r-test</string>
+          <string>03-sll-i-test</string>
         </entry>
         <entry>
           <string>Testdata</string>
           <testData>
-            <dataString>CLR EN CLK PROG A2
+            <dataString>CLR EN CLK PROG A0
 1   0   0   x    x
 0   0   0   x    x
 while (!(DONE))
-0   1   C   0    x
+0   1   C   3    x
 end while
-0   1   0   0    3</dataString>
+0   1   0   3    8</dataString>
           </testData>
         </entry>
       </elementAttributes>
-      <pos x="-480" y="-1520"/>
+      <pos x="-480" y="-1280"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>05-srl-i-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>CLR EN CLK PROG A0
+1   0   0   x    x
+0   0   0   x    x
+while (!(DONE))
+0   1   C   5    x
+end while
+0   1   0   5    8</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="-480" y="-1200"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Testcase</elementName>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>08-jal-test</string>
+        </entry>
+        <entry>
+          <string>Testdata</string>
+          <testData>
+            <dataString>EN CLR CLK PROG A0
+1  1   0   x    x
+1  0   0   x    x
+while (!(DONE))
+1  0   C   8    x
+end while
+1  0   0   8    3</dataString>
+          </testData>
+        </entry>
+      </elementAttributes>
+      <pos x="-340" y="-1280"/>
     </visualElement>
   </visualElements>
   <wires>
