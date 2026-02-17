@@ -1,6 +1,4 @@
 
-## 2) `riscv-processor` — README.md
-```md
 # RISC-V Single-Cycle Processor (Digital Logic)
 
 A single-cycle RISC-V processor designed in a digital circuit simulator. Includes key datapath components (register file, ALU, branch logic, memory) and test programs in `.hex`.
